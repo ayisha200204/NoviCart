@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Signup</title>   
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <!--------------------- HEADER --------------------->
+    <header class="header text-[#0F172A] bg-[#FFFFFF] p-2 px-5 flex items-center justify-between rounded-full sticky top-0 z-5 mx-auto shadow-md">
+        <div class="logo-container flex items-center space-x-2">
+            <a href="index.html"><img src="./assets/logo2.png" alt="Shop Logo" class="logo  w-16 h-16 rounded-full"></a>
+            <h1 class="text-4xl font-bold font-[norwester] text-[#172554]"><a href="index.html">NoviCart</a></h1>
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="search-bar flex items-center  justify-between bg-[#fffff] p-2 rounded-full border border-gray-300 max-w-2xl">
+            <i class="fa-solid fa-magnifying-glass" style="color: #172554;"></i>
+            <input type="text" placeholder="Search..." class="search-input px-2 outline-none">
+            <button class="search-button p-2 bg-[#172554] text-white rounded-full">Search</button>
+        </div>
+
+        <!-- BUTTONS -->
+        <div class="buttons flex space-x-4">
+             <button class="wishlist-button p-2 rounded-full text-[#172554] rounded-full hover:bg-[#172554] hover:text-white transition-colors duration-300">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+            <button class="cart-button p-2 text-[#172554] rounded-full hover:bg-[#172554] hover:text-white transition-colors duration-300">
+                <i class="fa-solid fa-cart-shopping"></i> 
+            </button>
+            <button class="sign-in-button border p-2 bg-[#172554] text-white rounded-full hover:cursor-pointer hover:bg-white hover:text-[#172554] transition-colors duration-300"><a href="login.html"> Sign In </a></button>
+        </div>
+    </header>
+    
+    <!--------------------- MAIN --------------------->
+    <main class="flex flex-row h-209 justify-between">
+        <!-- form -->
+        <div class="w-1/2 flex flex-col gap-10 text-[#172554] justify-center items-center py-20">
+            <h1 class="font-bold text-5xl ">Registration</h1>
+            <form class="flex flex-col justify-center items-center">
+                <input class=" mb-4 h-12 w-100 rounded-lg p-2 bg-gray-200" type="text" id="username" name="username" placeholder="Username" required>
+                <input class=" mb-4 h-12 w-100 rounded-lg p-2 bg-gray-200" type="email" id="email" name="email" placeholder="Email" required>  
+                <input class=" mb-4 h-12 w-100 rounded-lg p-2 bg-gray-200" type="password" id="password" name="password" placeholder="password" required>  
+                <button class="border p-3 bg-[#172554] m-5 w-100 font-bold text-white px-20 rounded-full hover:cursor-pointer hover:bg-white hover:text-[#172554] transition-colors duration-300" type="submit">Register</button>
+                <p>or register with social platforms</p>
+                <div>
+                    <i class="fa-brands fa-google text-3xl m-2 mt-5 p-5 text-[#172554]"></i>
+                    <i class="fa-brands fa-instagram text-3xl m-2 text-[#172554]"></i>
+                    <i class="fa-brands fa-facebook text-3xl m-2 text-[#172554]"></i>
+                    <i class="fa-brands fa-twitter text-3xl m-2 text-[#172554]"></i>
+                </div>
+            </form>
+        </div>
+        <!-- welcome -->
+        <div class="bg-[#172554] w-1/2  flex flex-col text-white items-center justify-center rounded-l-[200px]">
+            <h2 class="font-bold text-6xl mb-8">Welcome back!</h2>
+            <p class="text-xl mb-8">Already have an account? </p>
+            <button class="border p-3 px-20 font-bold rounded-full hover:cursor-pointer hover:bg-white hover:text-[#172554] transition-colors duration-300"><a href="login.html">Login</a></button>
+            
+        </div>
+    </main>
+</body>
+</html>

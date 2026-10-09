@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <!-- <link rel="stylesheet" href="./style.css"> -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body class="bg-slate-200">
+
+    <!--------------------- HEADER --------------------->
+    <header class="header text-[#0F172A] bg-[#FFFFFF] p-2 px-5 flex items-center justify-between rounded-full sticky top-0 z-5 mx-auto shadow-md">
+        <div class="logo-container flex items-center space-x-2">
+            <a href="index.html"><img src="./assets/logo2.png" alt="Shop Logo" class="logo  w-16 h-16 rounded-full"></a>
+            <h1 class="text-4xl font-bold font-[norwester] text-[#172554]"><a href="index.html">NoviCart</a></h1>
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="search-bar flex items-center  justify-between bg-[#fffff] p-2 rounded-full border border-gray-300 max-w-2xl">
+            <i class="fa-solid fa-magnifying-glass" style="color: #172554;"></i>
+            <input type="text" placeholder="Search..." class="search-input px-2 outline-none">
+            <button class="search-button p-2 bg-[#172554] text-white rounded-full">Search</button>
+        </div>
+
+        <!-- BUTTONS -->
+        <div class="buttons flex space-x-4">
+             <button class="wishlist-button p-2 rounded-full text-[#172554] rounded-full hover:bg-[#172554] hover:text-white transition-colors duration-300">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+            <button class="cart-button p-2 text-[#172554] rounded-full hover:bg-[#172554] hover:text-white transition-colors duration-300">
+                <i class="fa-solid fa-cart-shopping"></i> 
+            </button>
+            <button class="sign-in-button border p-2 bg-[#172554] text-white rounded-full hover:cursor-pointer hover:bg-white hover:text-[#172554] transition-colors duration-300"><a href="login.html"> Sign In </a></button>
+        </div>
+    </header>
+
+    <!--------------------- MAIN CONTENT --------------------->
+     <main class="main-content flex flex-col items-center bg-white h-full justify-center">
+        
+        <!------------ HERO SECTION   ------------>
+        <hero class="main-content flex flex-row mx-5  gap-30 px-20 items-center justify-center h-120 w-full bg-slate-200">
+            <div class="left_hero ">
+                <h1 class="text-6xl font-bold text-[#172554]  mb-4">Everything you need,<br> all in one place.</h1>
+                <h2 class="text-2xl  text-[#64748B] mb-4">Discover products across beauty, fashion, electronics, groceries and more.</h2>
+                <button class="shop-now-button p-3 bg-[#F97316] text-white  shadow-md rounded-full hover:bg-[#EA580C] hover:cursor-pointer hover:shadow-lg">
+                    <a href="#category">Explore Products</a>
+                </button>
+            </div>
+            <div class="right_hero flex items-center justify-center h-full">
+                <img src="./assets/image2.png" alt="Hero Image" class="hero-image w-full h-100 rounded-full shadow-xl">
+            </div>
+        </hero>
+
+        <!------------ CATEGORY CARD SECTION   ------------>
+        <section class=" p-5 rounded-4xl mt-5">
+            <!-- <div class="flex justify-center items-center gap-3 mb-5">
+                `<h2 class="text-3xl font-bold text-[#172554] text-center my-8"> CATEGORIES </h2>
+            </div> -->
+            <div id="categories" class=" grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 p-5 mx-10 ">
+                <button data-category="home-living" class="category-item relative">
+                    <img src="./assets/kitchen.png" alt="Beauty" class="category-image w-full h-[500px] rounded-lg shadow-md cursor-pointer hover:scale-105 transition-transform duration-300">
+                    <h1 class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-white text-4xl font-bold">Kitchen</h1>
+                </button>
+                <button data-category="beauty" class="category-item relative">
+                    <img src="./assets/beauty.png" alt="Beauty" class="category-image w-full h-[500px] rounded-lg shadow-md cursor-pointer hover:scale-105 transition-transform duration-300">
+                    <h1 class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-white text-4xl font-bold">Beauty</h1>
+                </button>
+                <button data-category="fashion" class="category-item relative">
+                    <img src="./assets/dress.png" alt="Beauty" class="category-image w-full h-[500px] rounded-lg shadow-md cursor-pointer hover:scale-105 transition-transform duration-300">
+                    <h1 class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-white text-4xl font-bold">Dress</h1>
+                </button>
+                <button data-category="electronics" class="category-item relative">
+                    <img src="./assets/laptops.png" alt="Beauty" class="category-image w-full h-[500px] rounded-lg shadow-md cursor-pointer hover:scale-105 transition-transform duration-300">
+                    <h1 class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-white text-4xl font-bold">Laptops</h1>
+                </button>
+                <button data-category="sports" class="category-item relative">
+                    <img src="./assets/sports.png" alt="Beauty" class="category-image w-full h-[500px] rounded-lg shadow-md cursor-pointer hover:scale-105 transition-transform duration-300">
+                    <h1 class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-white text-4xl font-bold">Sports</h1>
+                </button>
+            </div>
+        </section>
+        
+        <!------------ POPULAR SECTION   ------------>
+        <section class="w-full p-5 px-30 bg-slate-100 rounded-4xl">
+            <div class="flex justify-center items-center gap-3 mb-5">
+                <h2 class="text-3xl font-bold text-[#172554] text-center my-8"> POPULAR PRODUCTS </h2>
+            </div>
+            <div id="featured-product-card" class=" grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 p-5 mx-10 "></div>
+        </section>
+
+        <!------------ CATEGORY SECTION ------------>
+        <section id="category" class="featured-products my-8  sticky z-10">
+            <h2 class="text-3xl font-bold text-[#172554] text-center my-8"> SHOP BY CATEGORY </h2>
+            <div class="flex flex-wrap gap-4 justify-center mb-8">
+                <button data-category="all" aria-pressed="true" class="category-btn border border-[#E2E8F0] bg-[#172554] text-white text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">ALL</button>
+                <button data-category="beauty" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">BEAUTY</button>
+                <button data-category="fashion" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">FASHION</button>
+                <button data-category="electronics" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-40 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">ELECTRONICS</button>
+                <button data-category="home-living" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-45 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">HOME & LIVING</button>
+                <button data-category="groceries" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-40 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">GROCERIES</button>
+                <button data-category="vehicles" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">VEHICLES</button>
+                <button data-category="sports" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">SPORTS</button>
+            </div>
+        </section>
+
+        <!-- LOADING -->
+        <div id="loading" class="flex items-center justify-center p-5 mt-100">
+            <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-blue-500"></div> 
+        </div>
+
+        <!------------ PRODUCTS SECTION ------------>   
+        <section class="w-full p-5 px-30 bg-slate-100 rounded-4xl">
+            <div id="product-card" class=" grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 p-5 mx-10 "></div>
+            <div class="flex justify-center p-5">
+                <button id="load-more" class="hidden bg-[#172554] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#EFF6FF] hover:text-[#172554] hover:border hover:border-[#172554] transition">
+                    Load More
+                </button>
+            </div>
+        </section>
+
+        <!------------ WHY SHOP WITH US? ------------>
+        <section class="w-full p-10 bg-slate-200 pb-15">
+            <h2 class="text-2xl font-bold text-center mt-5 mb-10 text-[#172554]">Why Shop With Us?</h2>
+            <div class="grid grid-cols-3 gap-5">
+                <div class="text-center">
+                    <i class="fas fa-shipping-fast text-4xl text-[#172554] mb-3"></i>
+                    <h3 class="text-lg font-semibold text-[#172554]">Free Shipping</h3>
+                    <p class="text-[#64748B]">Enjoy free shipping on all orders over $50.</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-undo text-4xl text-[#172554] mb-3"></i>
+                    <h3 class="text-lg font-semibold text-[#172554]">Easy Returns</h3>
+                    <p class="text-[#64748B]">Not satisfied? Return it for a full refund.</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-lock text-4xl text-[#172554] mb-3"></i>
+                    <h3 class="text-lg font-semibold text-[#172554]">Secure Payment</h3>
+                    <p class="text-[#64748B]">Your payment information is always secure.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!--------------------- FOOTER --------------------->
+    <footer class="bg-[#172554] text-white">
+        <div class="footer-content  p-10 flex px-20 justify-between sticky bottom-0 z-5 mx-auto shadow-md">
+            <div>
+                <h1 class="font-bold text-2xl mb-2 hover:text-[#F97316]"><a href="index.html">NoviCart</a></h1>
+                <h2>Everything you need, all in one place.</h2>
+                <h3 class="text-sm my-2 mb-4">Discover products you'll love at prices you'll appreciate.</h3>
+                <div class="social-icons flex space-x-4">
+                    <a href="#" class="hover:text-[#F97316]"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="hover:text-[#F97316]"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="hover:text-[#F97316]"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div>
+                <h2 class="font-semibold text-lg mb-2">Quick Links</h2>
+                <ul>
+                    <li><a href="#top" class="hover:text-[#F97316]">Home</a></li>
+                    <li><a href="#category" class="hover:text-[#F97316]">Categories</a></li>
+                    <li><a href="#wishlist" class="hover:text-[#F97316]">Wishlist</a></li>
+                    <li><a href="#cart" class="hover:text-[#F97316]">Cart</a></li>
+                    <li><a href="#my-orders" class="hover:text-[#F97316]">My Orders</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="font-semibold text-lg mb-2">Customer Service</h2>
+                <ul>
+                    <li><a href="#" class="hover:text-[#F97316]">Contact Us</a></li>
+                    <li><a href="#" class="hover:text-[#F97316]">FAQs</a></li>
+                    <li><a href="#" class="hover:text-[#F97316]">Shipping Information</a></li>
+                    <li><a href="#" class="hover:text-[#F97316]">Returns & Refunds</a></li>
+                    <li><a href="#" class="hover:text-[#F97316]">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-[#F97316]">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="font-semibold text-lg mb-2">Get in Touch</h2>
+                <p class="text-white mb-1">Have questions or feedback? We'd love to hear from you!</p>
+                <p><i class="fa-solid fa-envelope mb-1"></i> info@novicart.com</p>
+                <p><i class="fa-solid fa-phone mb-1"></i> +91 9876543210</p>
+                <p><i class="fa-solid fa-location-dot mb-1"></i> Kozhikode, Kerala, India</p>
+            </div>
+        </div>
+        <p class="text-white text-center p-2">&copy; 2026 NoviCart. All rights reserved.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
