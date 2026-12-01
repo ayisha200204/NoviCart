@@ -12,7 +12,7 @@
 <body class="bg-slate-200">
 
     <!--------------------- HEADER --------------------->
-    <header class="header text-[#0F172A] bg-[#FFFFFF] p-2 px-5 flex items-center justify-between rounded-full sticky top-0 z-5 mx-auto shadow-md">
+    <header class="header text-[#0F172A] bg-[#FFFFFF] p-2 px-5 flex items-center justify-between rounded-full sticky top-0 z-42 mx-auto shadow-md">
         <div class="logo-container flex items-center space-x-2">
             <a href="index.html"><img src="./assets/logo2.png" alt="Shop Logo" class="logo  w-16 h-16 rounded-full"></a>
             <h1 class="text-4xl font-bold font-[norwester] text-[#172554]"><a href="index.html">NoviCart</a></h1>
@@ -92,35 +92,37 @@
         </section>
 
         <!------------ CATEGORY SECTION ------------>
-        <section id="category" class="featured-products my-8  sticky z-10">
+        <section id="category" class="featured-products my-8">
             <h2 class="text-3xl font-bold text-[#172554] text-center my-8"> SHOP BY CATEGORY </h2>
-            <div class="flex flex-wrap gap-4 justify-center mb-8">
-                <button data-category="all" aria-pressed="true" class="category-btn border border-[#E2E8F0] bg-[#172554] text-white text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">ALL</button>
-                <button data-category="beauty" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">BEAUTY</button>
-                <button data-category="fashion" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">FASHION</button>
-                <button data-category="electronics" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-40 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">ELECTRONICS</button>
-                <button data-category="home-living" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-45 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">HOME & LIVING</button>
-                <button data-category="groceries" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-40 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">GROCERIES</button>
-                <button data-category="vehicles" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">VEHICLES</button>
-                <button data-category="sports" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">SPORTS</button>
+            <div class="sticky top-[80px] z-40 w-full bg-white/95 shadow-sm backdrop-blur-sm border-b border-slate-200 py-4">
+                <div class="flex flex-wrap gap-4 justify-center">
+                    <button data-category="all" aria-pressed="true" class="category-btn border border-[#E2E8F0] bg-[#172554] text-white text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">ALL</button>
+                    <button data-category="beauty" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">BEAUTY</button>
+                    <button data-category="fashion" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">FASHION</button>
+                    <button data-category="electronics" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-40 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">ELECTRONICS</button>
+                    <button data-category="home-living" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-45 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">HOME & LIVING</button>
+                    <button data-category="groceries" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-40 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">GROCERIES</button>
+                    <button data-category="vehicles" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">VEHICLES</button>
+                    <button data-category="sports" aria-pressed="false" class="category-btn border border-[#E2E8F0] text-[#172554] text-lg p-3 w-30 hover:scale-110 font-bold text-center shadow-md rounded-full cursor-pointer">SPORTS</button>
+                </div>
             </div>
-        </section>
+        
 
-        <!-- LOADING -->
-        <div id="loading" class="flex items-center justify-center p-5 mt-100">
-            <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-blue-500"></div> 
-        </div>
-
-        <!------------ PRODUCTS SECTION ------------>   
-        <section class="w-full p-5 px-30 bg-slate-100 rounded-4xl">
-            <div id="product-card" class=" grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 p-5 mx-10 "></div>
-            <div class="flex justify-center p-5">
-                <button id="load-more" class="hidden bg-[#172554] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#EFF6FF] hover:text-[#172554] hover:border hover:border-[#172554] transition">
-                    Load More
-                </button>
+            <!-- LOADING -->
+            <div id="loading" class="flex items-center justify-center p-5 mt-100">
+                <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-blue-500"></div> 
             </div>
-        </section>
 
+            <!------------ PRODUCTS SECTION ------------>   
+            <section class="w-full p-5 px-30 bg-slate-100 rounded-4xl">
+                <div id="product-card" class=" grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 p-5 mx-10 "></div>
+                <div class="flex justify-center p-5">
+                    <button id="load-more" class="hidden bg-[#172554] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#EFF6FF] hover:text-[#172554] hover:border hover:border-[#172554] transition">
+                        Load More
+                    </button>
+                </div>
+            </section>
+        </section>
         <!------------ WHY SHOP WITH US? ------------>
         <section class="w-full p-10 bg-slate-200 pb-15">
             <h2 class="text-2xl font-bold text-center mt-5 mb-10 text-[#172554]">Why Shop With Us?</h2>
